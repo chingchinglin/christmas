@@ -1,0 +1,10 @@
+# Codex originals and title versions not used on the page
+img/src/
+img/title-1.png
+img/title-2.png
+img/title-3.png
+img/thin-1.png
+img/thin-2.png
+.DS_Store
+# working copy kept locally; index.html is the published page
+沒有禮物送給你.html
